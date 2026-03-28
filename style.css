@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+:root{
+    --primary-color:blue;
+    --text-color:var(--text-color);
+    --backgroung-color:black;
+
+}
+html{font-size: 12px;}
+
+body{
+    margin: 0;
+    background-color: #D9B68E;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/*commom styles*/
+img{border-image-width:100%;}
+
+a{text-decoration: none;
+    color: var(--text-color);
+
+    
+}
+.description{
+    color:#4B2E2E;
+    font-size: 1.1rem;
+    font-style: normal;
+    text-size-adjust: auto;
+} 
+.title1{
+    text-align: center;
+    font-size: 3rem;
+    padding-bottom: 80px;
+    padding-top: 20px;
+    color: #B68D4C;
+    font-style: oblique;
+}
+.title2{
+    font-size: 1.5rem;
+    padding-bottom:8px;
+    color:#4B2E2E;
+
+}
+
+.figcaption{
+    background-color: #B68D4C;
+    color:#fff;
+    border: solid;
+    border-color: #fff;
+    font-weight: 600;
+    margin: 0;
+    padding: 5px;
+    text-transform: uppercase;
+    font-family: cursive;
+
+}
+
+
+/*Layouts*/
+.pastries-section img{
+    width: 200px;
+    height: auto;
+    border-radius: 8px;
+}
+.pastries-section{
+    overflow: auto;
+    justify-content: space-around;
+    padding: 20px;
+}
+.pastry{
+    float: left;
+    width: 250px;
+    text-align: center;
+    background-color:FAF3E0;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 8px;
+    border-color: #E5D5B2;
+    position: relative;
+    overflow: hidden;
+
+}
+.pastry img{
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+
+}
+
+
+@media(max-width:480px){
+   .pastry{
+    width: 90%;
+    float: none;
+    margin: 10px auto;
+   }
+    }
+
+.figcaption{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #fff;
+    opacity: 0;
+    transition: opacity o.3s ease;
+    z-index: 2;
+    font-size: 1.2rem;
+    border-radius: 4px;
+}
+
+.pastry:hover .pastry-image {
+    transform: scale(1.05); 
+}
+
+
+.pastry:hover .figcaption,
+.pastry:hover{
+    opacity: 1; 
+}

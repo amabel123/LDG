@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+:root{
+    --primary-color:blue;
+    --text-color:#B87333;
+    --background-color:black;
+}
+html {font-size: 18px;}
+
+body{
+    margin: 10px;
+    background-color: #D4E2D4;
+}
+
+/*commom styles*/
+.dt{
+    color:#4B2A3B;
+    font-size: 22px;
+    margin-top: 15px;
+    margin-bottom: 5px
+}
+
+/*layouts*/
+
+/*header*/
+
+.img{
+    border-image-width: 100%;
+    max-width: 100%;
+    max-height: 20px;
+}
+
+.title1{
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 30px;
+    color: #2A3A4E;
+    margin-bottom: 6px;
+}
+
+
+.header{
+    color: #B87333;
+}
+
+
+.content{
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+    color: #B87333;
+}
+
+
+/*ingredients*/
+.title2{
+    font-size: 35px;
+    text-transform: uppercase;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    color: #2A3A4E;
+}
+
+.ingredients dd {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+/*preparation*/
+.preparation dd {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+/*tips*/
+.footer li {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+@media (max-width:480px){
+    .content{
+        width: 100%;
+        float: none;
+        margin: 10px;
+       }
+       .img{
+        max-width: 100%;
+       }
+}
+
+
